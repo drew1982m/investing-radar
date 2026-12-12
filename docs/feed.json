@@ -1,281 +1,281 @@
 {
-  "generated_utc": "2026-12-11T23:25:31.898168+00:00",
-  "date": "2026-12-11",
+  "generated_utc": "2026-12-12T22:06:24.277433+00:00",
+  "date": "2026-12-12",
   "appstore": [
     {
-      "name": "ManyPets",
-      "label": "GB / Finance (free)",
-      "rank": 31,
-      "prev_rank": 72,
-      "delta": 41,
-      "signal": "+41 rank climb",
-      "app_id": "6800750966",
-      "country": "gb",
-      "score": 192
-    },
-    {
-      "name": "Abercrombie & Fitch",
+      "name": "DICK\u2019S Sporting Goods",
       "label": "US / Shopping (free)",
-      "rank": 41,
-      "prev_rank": 84,
-      "delta": 43,
-      "signal": "+43 rank climb",
-      "app_id": "339041767",
+      "rank": 12,
+      "prev_rank": 33,
+      "delta": 21,
+      "signal": "+21 rank climb",
+      "app_id": "556653197",
       "country": "us",
-      "score": 188
+      "score": 151
     },
     {
-      "name": "First Watch Mobile App",
+      "name": "Toss - Make finance easier",
+      "label": "AU / Finance (free)",
+      "rank": 51,
+      "prev_rank": 80,
+      "delta": 29,
+      "signal": "+29 rank climb",
+      "app_id": "839333328",
+      "country": "au",
+      "score": 136
+    },
+    {
+      "name": "Nagad",
+      "label": "GB / Finance (free)",
+      "rank": 53,
+      "prev_rank": 78,
+      "delta": 25,
+      "signal": "+25 rank climb",
+      "app_id": "1471844924",
+      "country": "gb",
+      "score": 122
+    },
+    {
+      "name": "PhonePe: UPI & Credit Card App",
+      "label": "AU / Finance (free)",
+      "rank": 16,
+      "prev_rank": 28,
+      "delta": 12,
+      "signal": "+12 rank climb",
+      "app_id": "1170055821",
+      "country": "au",
+      "score": 120
+    },
+    {
+      "name": "bKash",
+      "label": "GB / Finance (free)",
+      "rank": 44,
+      "prev_rank": 65,
+      "delta": 21,
+      "signal": "+21 rank climb",
+      "app_id": "1351183172",
+      "country": "gb",
+      "score": 119
+    },
+    {
+      "name": "Frasers Plus",
+      "label": "GB / Finance (free)",
+      "rank": 9,
+      "prev_rank": 17,
+      "delta": 8,
+      "signal": "+8 rank climb",
+      "app_id": "1612215379",
+      "country": "gb",
+      "score": 115
+    },
+    {
+      "name": "Yelp: Food, Services & Reviews",
+      "label": "US / Food & Drink (free)",
+      "rank": 14,
+      "prev_rank": 23,
+      "delta": 9,
+      "signal": "+9 rank climb",
+      "app_id": "284910350",
+      "country": "us",
+      "score": 113
+    },
+    {
+      "name": "Domino's Pizza USA",
+      "label": "US / Food & Drink (free)",
+      "rank": 9,
+      "prev_rank": 15,
+      "delta": 6,
+      "signal": "+6 rank climb",
+      "app_id": "436491861",
+      "country": "us",
+      "score": 109
+    },
+    {
+      "name": "Splitwise",
+      "label": "GB / Finance (free)",
+      "rank": 38,
+      "prev_rank": 53,
+      "delta": 15,
+      "signal": "+15 rank climb",
+      "app_id": "458023433",
+      "country": "gb",
+      "score": 107
+    },
+    {
+      "name": "Texas Roadhouse Mobile",
       "label": "US / Food & Drink (free)",
       "rank": 49,
-      "prev_rank": 93,
-      "delta": 44,
-      "signal": "+44 rank climb",
-      "app_id": "1206528977",
+      "prev_rank": 67,
+      "delta": 18,
+      "signal": "+18 rank climb",
+      "app_id": "1097534083",
       "country": "us",
-      "score": 183
-    },
-    {
-      "name": "LemFi \u2014 Send. Save. Grow.",
-      "label": "AU / Finance (free)",
-      "rank": 43,
-      "prev_rank": 73,
-      "delta": 30,
-      "signal": "+30 rank climb",
-      "app_id": "1533066809",
-      "country": "au",
-      "score": 147
-    },
-    {
-      "name": "David Jones",
-      "label": "AU / Shopping (free)",
-      "rank": 38,
-      "prev_rank": 64,
-      "delta": 26,
-      "signal": "+26 rank climb",
-      "app_id": "6477397747",
-      "country": "au",
-      "score": 140
-    },
-    {
-      "name": "Picnic Insurance",
-      "label": "GB / Finance (free)",
-      "rank": 10,
-      "prev_rank": 26,
-      "delta": 16,
-      "signal": "+16 rank climb",
-      "app_id": "6801177744",
-      "country": "gb",
-      "score": 138
+      "score": 105
     },
     {
       "name": "Taptap Send: Money Transfer",
       "label": "US / Finance (free)",
-      "rank": 24,
-      "prev_rank": 39,
-      "delta": 15,
-      "signal": "+15 rank climb",
+      "rank": 17,
+      "prev_rank": 24,
+      "delta": 7,
+      "signal": "+7 rank climb",
       "app_id": "1413346006",
       "country": "us",
-      "score": 121
-    },
-    {
-      "name": "7-Eleven: Rewards & Shopping",
-      "label": "US / Food & Drink (free)",
-      "rank": 7,
-      "prev_rank": 16,
-      "delta": 9,
-      "signal": "+9 rank climb",
-      "app_id": "589653414",
-      "country": "us",
-      "score": 120
-    },
-    {
-      "name": "Speedway: Rewards & Shopping",
-      "label": "US / Food & Drink (free)",
-      "rank": 30,
-      "prev_rank": 45,
-      "delta": 15,
-      "signal": "+15 rank climb",
-      "app_id": "568047979",
-      "country": "us",
-      "score": 115
-    },
-    {
-      "name": "Bath & Body Works | B&BW",
-      "label": "US / Shopping (free)",
-      "rank": 21,
-      "prev_rank": 32,
-      "delta": 11,
-      "signal": "+11 rank climb",
-      "app_id": "1256027729",
-      "country": "us",
-      "score": 112
-    },
-    {
-      "name": "AMP Bank GO: Digital Banking",
-      "label": "AU / Finance (free)",
-      "rank": 14,
-      "prev_rank": 20,
-      "delta": 6,
-      "signal": "+6 rank climb",
-      "app_id": "6578432956",
-      "country": "au",
       "score": 104
-    },
-    {
-      "name": "Too Good To Go: End Food Waste",
-      "label": "US / Food & Drink (free)",
-      "rank": 14,
-      "prev_rank": 19,
-      "delta": 5,
-      "signal": "+5 rank climb",
-      "app_id": "1060683933",
-      "country": "us",
-      "score": 101
-    },
-    {
-      "name": "Splitwise",
-      "label": "AU / Finance (free)",
-      "rank": 29,
-      "prev_rank": 38,
-      "delta": 9,
-      "signal": "+9 rank climb",
-      "app_id": "458023433",
-      "country": "au",
-      "score": 98
-    },
-    {
-      "name": "Prezzee eGift cards",
-      "label": "AU / Shopping (free)",
-      "rank": 21,
-      "prev_rank": 27,
-      "delta": 6,
-      "signal": "+6 rank climb",
-      "app_id": "1047060902",
-      "country": "au",
-      "score": 97
     },
     {
       "name": "MyPayNow.",
       "label": "AU / Finance (free)",
-      "rank": 25,
-      "prev_rank": 32,
+      "rank": 18,
+      "prev_rank": 25,
       "delta": 7,
       "signal": "+7 rank climb",
       "app_id": "6767104934",
       "country": "au",
-      "score": 96
+      "score": 103
     },
     {
-      "name": "Bendigo Bank",
+      "name": "Suica",
       "label": "AU / Finance (free)",
-      "rank": 31,
-      "prev_rank": 40,
+      "rank": 24,
+      "prev_rank": 33,
       "delta": 9,
       "signal": "+9 rank climb",
-      "app_id": "482844929",
+      "app_id": "1156875272",
       "country": "au",
-      "score": 96
+      "score": 103
     },
     {
-      "name": "Old Navy: Shop for New Clothes",
+      "name": "Bath & Body Works | B&BW",
       "label": "US / Shopping (free)",
-      "rank": 31,
-      "prev_rank": 40,
+      "rank": 15,
+      "prev_rank": 21,
+      "delta": 6,
+      "signal": "+6 rank climb",
+      "app_id": "1256027729",
+      "country": "us",
+      "score": 103
+    },
+    {
+      "name": "Paytm: Secure UPI Payments",
+      "label": "AU / Finance (free)",
+      "rank": 25,
+      "prev_rank": 34,
       "delta": 9,
       "signal": "+9 rank climb",
-      "app_id": "342792281",
-      "country": "us",
-      "score": 96
+      "app_id": "473941634",
+      "country": "au",
+      "score": 102
     },
     {
-      "name": "Veygo by Admiral Insurance",
+      "name": "Zilch: Smart Credit",
       "label": "GB / Finance (free)",
-      "rank": 44,
-      "prev_rank": 56,
-      "delta": 12,
-      "signal": "+12 rank climb",
-      "app_id": "1552373275",
-      "country": "gb",
-      "score": 92
-    },
-    {
-      "name": "Sezzle: Buy Now, Pay Later",
-      "label": "US / Shopping (free)",
-      "rank": 35,
-      "prev_rank": 43,
-      "delta": 8,
-      "signal": "+8 rank climb",
-      "app_id": "1434922495",
-      "country": "us",
-      "score": 89
-    },
-    {
-      "name": "Polymarket: Trade Live Sports",
-      "label": "US / Finance (free)",
-      "rank": 29,
-      "prev_rank": 34,
+      "rank": 13,
+      "prev_rank": 18,
       "delta": 5,
       "signal": "+5 rank climb",
-      "app_id": "6648798962",
-      "country": "us",
-      "score": 86
+      "app_id": "1545361238",
+      "country": "gb",
+      "score": 102
     },
     {
-      "name": "Sheetz Food Delivery & Rewards",
-      "label": "US / Food & Drink (free)",
-      "rank": 53,
-      "prev_rank": 66,
-      "delta": 13,
-      "signal": "+13 rank climb",
-      "app_id": "623188302",
-      "country": "us",
-      "score": 86
-    },
-    {
-      "name": "Wagetap: Instant Cash Advance",
-      "label": "AU / Finance (free)",
-      "rank": 60,
-      "prev_rank": 75,
-      "delta": 15,
-      "signal": "+15 rank climb",
-      "app_id": "1513517219",
+      "name": "City Beach - Fashion & Swim",
+      "label": "AU / Shopping (free)",
+      "rank": 32,
+      "prev_rank": 43,
+      "delta": 11,
+      "signal": "+11 rank climb",
+      "app_id": "6469306608",
       "country": "au",
-      "score": 85
+      "score": 101
+    },
+    {
+      "name": "Revolut \u2014 Teen Finance",
+      "label": "GB / Finance (free)",
+      "rank": 71,
+      "prev_rank": 95,
+      "delta": 24,
+      "signal": "+24 rank climb",
+      "app_id": "1499857038",
+      "country": "gb",
+      "score": 101
+    },
+    {
+      "name": "Everyday Rewards",
+      "label": "AU / Shopping (free)",
+      "rank": 15,
+      "prev_rank": 20,
+      "delta": 5,
+      "signal": "+5 rank climb",
+      "app_id": "1489403660",
+      "country": "au",
+      "score": 100
+    },
+    {
+      "name": "Splitwise",
+      "label": "AU / Finance (free)",
+      "rank": 22,
+      "prev_rank": 29,
+      "delta": 7,
+      "signal": "+7 rank climb",
+      "app_id": "458023433",
+      "country": "au",
+      "score": 99
+    },
+    {
+      "name": "Abercrombie & Fitch",
+      "label": "US / Shopping (free)",
+      "rank": 31,
+      "prev_rank": 41,
+      "delta": 10,
+      "signal": "+10 rank climb",
+      "app_id": "339041767",
+      "country": "us",
+      "score": 99
     },
     {
       "name": "Cuvva",
       "label": "GB / Finance (free)",
-      "rank": 33,
-      "prev_rank": 39,
-      "delta": 6,
-      "signal": "+6 rank climb",
-      "app_id": "979980804",
-      "country": "gb",
-      "score": 85
-    },
-    {
-      "name": "Cleo AI: Manage Your Money",
-      "label": "GB / Finance (free)",
-      "rank": 39,
-      "prev_rank": 47,
+      "rank": 25,
+      "prev_rank": 33,
       "delta": 8,
       "signal": "+8 rank climb",
-      "app_id": "1447274646",
+      "app_id": "979980804",
       "country": "gb",
-      "score": 85
+      "score": 99
     },
     {
-      "name": "Zopa Bank \u2013 Mobile Banking",
-      "label": "GB / Finance (free)",
-      "rank": 35,
-      "prev_rank": 41,
-      "delta": 6,
-      "signal": "+6 rank climb",
-      "app_id": "1324011914",
-      "country": "gb",
-      "score": 83
+      "name": "WageGo: Earned Wage Access",
+      "label": "AU / Finance (free)",
+      "rank": 23,
+      "prev_rank": 30,
+      "delta": 7,
+      "signal": "+7 rank climb",
+      "app_id": "6780753708",
+      "country": "au",
+      "score": 98
+    },
+    {
+      "name": "Wagetap: Instant Cash Advance",
+      "label": "AU / Finance (free)",
+      "rank": 46,
+      "prev_rank": 60,
+      "delta": 14,
+      "signal": "+14 rank climb",
+      "app_id": "1513517219",
+      "country": "au",
+      "score": 96
+    },
+    {
+      "name": "Waffle House Ordering",
+      "label": "US / Food & Drink (free)",
+      "rank": 73,
+      "prev_rank": 96,
+      "delta": 23,
+      "signal": "+23 rank climb",
+      "app_id": "1521577174",
+      "country": "us",
+      "score": 96
     }
   ],
   "trends": [],
@@ -284,101 +284,101 @@
     {
       "name": "EL4CTEO/fast-anything",
       "topic": "developer-tools",
-      "stars": 7283,
+      "stars": 7341,
       "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, p",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "signal": "7283\u2605 in <30d",
-      "score": 7283
+      "signal": "7341\u2605 in <30d",
+      "score": 7341
     },
     {
       "name": "RMvdesi/obsidian-prism",
       "topic": "developer-tools",
-      "stars": 5440,
+      "stars": 5513,
       "desc": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity",
       "url": "https://github.com/RMvdesi/obsidian-prism",
-      "signal": "5440\u2605 in <30d",
-      "score": 5440
+      "signal": "5513\u2605 in <30d",
+      "score": 5513
     },
     {
       "name": "INK-Q/agy-fast",
       "topic": "ai-agent",
-      "stars": 5436,
+      "stars": 5510,
       "desc": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%),",
       "url": "https://github.com/INK-Q/agy-fast",
-      "signal": "5436\u2605 in <30d",
-      "score": 5436
+      "signal": "5510\u2605 in <30d",
+      "score": 5510
     },
     {
       "name": "INK-Q/agy-fast",
       "topic": "developer-tools",
-      "stars": 5436,
+      "stars": 5510,
       "desc": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%),",
       "url": "https://github.com/INK-Q/agy-fast",
-      "signal": "5436\u2605 in <30d",
-      "score": 5436
+      "signal": "5510\u2605 in <30d",
+      "score": 5510
     },
     {
       "name": "Misakago/langcore-live2d-studio",
       "topic": "ai-agent",
-      "stars": 2619,
+      "stars": 2890,
       "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "signal": "2619\u2605 in <30d",
-      "score": 2619
+      "signal": "2890\u2605 in <30d",
+      "score": 2890
     },
     {
       "name": "githubnext/projections",
       "topic": "developer-tools",
-      "stars": 1104,
+      "stars": 1133,
       "desc": "Review code changes (without reviewing code)",
       "url": "https://github.com/githubnext/projections",
-      "signal": "1104\u2605 in <30d",
-      "score": 1104
+      "signal": "1133\u2605 in <30d",
+      "score": 1133
     },
     {
-      "name": "sherwinvishesh/clara",
+      "name": "warpdotdev/open-factory-spec",
       "topic": "developer-tools",
-      "stars": 1005,
-      "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI",
-      "url": "https://github.com/sherwinvishesh/clara",
-      "signal": "1005\u2605 in <30d",
-      "score": 1005
+      "stars": 1049,
+      "desc": "Open Factory Spec is an open, declarative specification for building software factories.",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "signal": "1049\u2605 in <30d",
+      "score": 1049
     },
     {
       "name": "w01fb0ss/PiBot",
       "topic": "ai-agent",
-      "stars": 958,
+      "stars": 963,
       "desc": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before an",
       "url": "https://github.com/w01fb0ss/PiBot",
-      "signal": "958\u2605 in <30d",
-      "score": 958
+      "signal": "963\u2605 in <30d",
+      "score": 963
     },
     {
       "name": "sarvarbekabdupattoyev/dictator-win",
       "topic": "ai-agent",
-      "stars": 826,
+      "stars": 827,
       "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Tele",
       "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-      "signal": "826\u2605 in <30d",
-      "score": 826
+      "signal": "827\u2605 in <30d",
+      "score": 827
     },
     {
       "name": "andrewngcanton-gif/MCP-SuperAssistant-G",
       "topic": "ai-agent",
-      "stars": 779,
+      "stars": 811,
       "desc": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP \u2014 read/edit local projects, run commands, and loop ",
       "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
-      "signal": "779\u2605 in <30d",
-      "score": 779
+      "signal": "811\u2605 in <30d",
+      "score": 811
     },
     {
       "name": "backfill-io/backfill",
       "topic": "fintech",
-      "stars": 84,
+      "stars": 92,
       "desc": "Accounting software that's actually fast and beautiful. Open-source, self-hosted bookkeeping built with Elixir, Phoenix ",
       "url": "https://github.com/backfill-io/backfill",
-      "signal": "84\u2605 in <30d",
-      "score": 84
+      "signal": "92\u2605 in <30d",
+      "score": 92
     }
   ],
   "notes": []
