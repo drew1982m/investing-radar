@@ -1,28 +1,17 @@
 {
-  "generated_utc": "2026-12-16T02:17:43.474982+00:00",
+  "generated_utc": "2026-12-16T17:12:28.780852+00:00",
   "date": "2026-12-16",
   "appstore": [
     {
       "name": "Tropical Smoothie Cafe",
       "label": "US / Food & Drink (free)",
-      "rank": 9,
+      "rank": 8,
       "prev_rank": 62,
-      "delta": 53,
-      "signal": "+53 rank climb",
+      "delta": 54,
+      "signal": "+54 rank climb",
       "app_id": "1470030691",
       "country": "us",
-      "score": 250
-    },
-    {
-      "name": "Legal & General",
-      "label": "GB / Finance (free)",
-      "rank": 18,
-      "prev_rank": 60,
-      "delta": 42,
-      "signal": "+42 rank climb",
-      "app_id": "6449426245",
-      "country": "gb",
-      "score": 208
+      "score": 254
     },
     {
       "name": "MoneyFirst",
@@ -36,246 +25,257 @@
       "score": 207
     },
     {
+      "name": "Legal & General",
+      "label": "GB / Finance (free)",
+      "rank": 20,
+      "prev_rank": 60,
+      "delta": 40,
+      "signal": "+40 rank climb",
+      "app_id": "6449426245",
+      "country": "gb",
+      "score": 200
+    },
+    {
+      "name": "Universal Gift Card",
+      "label": "AU / Finance (free)",
+      "rank": 21,
+      "prev_rank": 60,
+      "delta": 39,
+      "signal": "+39 rank climb",
+      "app_id": "1558612959",
+      "country": "au",
+      "score": 196
+    },
+    {
+      "name": "Rest Super",
+      "label": "AU / Finance (free)",
+      "rank": 20,
+      "prev_rank": 50,
+      "delta": 30,
+      "signal": "+30 rank climb",
+      "app_id": "1159541365",
+      "country": "au",
+      "score": 170
+    },
+    {
       "name": "Boglefx",
       "label": "AU / Finance (free)",
-      "rank": 52,
+      "rank": 55,
       "prev_rank": 93,
-      "delta": 41,
-      "signal": "+41 rank climb",
+      "delta": 38,
+      "signal": "+38 rank climb",
       "app_id": "6801027881",
       "country": "au",
-      "score": 171
+      "score": 159
     },
     {
       "name": "DFAS myPay",
       "label": "US / Finance (free)",
-      "rank": 17,
+      "rank": 2,
       "prev_rank": null,
       "delta": null,
       "signal": "NEW to chart",
       "app_id": "6800382207",
       "country": "us",
-      "score": 123
+      "score": 138
+    },
+    {
+      "name": "Four | Buy Now, Pay Later",
+      "label": "US / Shopping (free)",
+      "rank": 14,
+      "prev_rank": 30,
+      "delta": 16,
+      "signal": "+16 rank climb",
+      "app_id": "1527063669",
+      "country": "us",
+      "score": 134
+    },
+    {
+      "name": "Concora Credit",
+      "label": "US / Finance (free)",
+      "rank": 62,
+      "prev_rank": 91,
+      "delta": 29,
+      "signal": "+29 rank climb",
+      "app_id": "6449258739",
+      "country": "us",
+      "score": 125
+    },
+    {
+      "name": "EveryDollar: Budget Management",
+      "label": "US / Finance (free)",
+      "rank": 52,
+      "prev_rank": 76,
+      "delta": 24,
+      "signal": "+24 rank climb",
+      "app_id": "942571931",
+      "country": "us",
+      "score": 120
+    },
+    {
+      "name": "Smart Salary Packaging",
+      "label": "AU / Finance (free)",
+      "rank": 27,
+      "prev_rank": 42,
+      "delta": 15,
+      "signal": "+15 rank climb",
+      "app_id": "6751791423",
+      "country": "au",
+      "score": 118
+    },
+    {
+      "name": "Nike: Engineered for Athletes",
+      "label": "AU / Shopping (free)",
+      "rank": 53,
+      "prev_rank": 76,
+      "delta": 23,
+      "signal": "+23 rank climb",
+      "app_id": "1095459556",
+      "country": "au",
+      "score": 116
     },
     {
       "name": "Ad It Up",
       "label": "US / Shopping (free)",
-      "rank": 22,
+      "rank": 24,
       "prev_rank": null,
       "delta": null,
       "signal": "NEW to chart",
       "app_id": "6737984094",
       "country": "us",
-      "score": 118
+      "score": 116
     },
     {
       "name": "Scottish Widows",
       "label": "GB / Finance (free)",
-      "rank": 10,
+      "rank": 8,
       "prev_rank": 16,
-      "delta": 6,
-      "signal": "+6 rank climb",
+      "delta": 8,
+      "signal": "+8 rank climb",
       "app_id": "1502431233",
       "country": "gb",
-      "score": 108
-    },
-    {
-      "name": "Plum: Smart Saving & Investing",
-      "label": "GB / Finance (free)",
-      "rank": 54,
-      "prev_rank": 72,
-      "delta": 18,
-      "signal": "+18 rank climb",
-      "app_id": "1456139507",
-      "country": "gb",
-      "score": 100
-    },
-    {
-      "name": "MyAviva - Insurance & finance",
-      "label": "GB / Finance (free)",
-      "rank": 21,
-      "prev_rank": 27,
-      "delta": 6,
-      "signal": "+6 rank climb",
-      "app_id": "852352703",
-      "country": "gb",
-      "score": 97
+      "score": 116
     },
     {
       "name": "Prezzee eGift cards",
       "label": "AU / Shopping (free)",
-      "rank": 21,
+      "rank": 16,
       "prev_rank": 26,
-      "delta": 5,
-      "signal": "+5 rank climb",
-      "app_id": "1047060902",
-      "country": "au",
-      "score": 94
-    },
-    {
-      "name": "Four | Buy Now, Pay Later",
-      "label": "US / Shopping (free)",
-      "rank": 24,
-      "prev_rank": 30,
-      "delta": 6,
-      "signal": "+6 rank climb",
-      "app_id": "1527063669",
-      "country": "us",
-      "score": 94
-    },
-    {
-      "name": "CAVA | Order Online",
-      "label": "US / Food & Drink (free)",
-      "rank": 36,
-      "prev_rank": 46,
       "delta": 10,
       "signal": "+10 rank climb",
-      "app_id": "726270499",
-      "country": "us",
-      "score": 94
-    },
-    {
-      "name": "Universal Gift Card",
-      "label": "AU / Finance (free)",
-      "rank": 47,
-      "prev_rank": 60,
-      "delta": 13,
-      "signal": "+13 rank climb",
-      "app_id": "1558612959",
+      "app_id": "1047060902",
       "country": "au",
-      "score": 92
+      "score": 114
     },
     {
-      "name": "BIG W",
-      "label": "AU / Shopping (free)",
-      "rank": 29,
-      "prev_rank": 36,
-      "delta": 7,
-      "signal": "+7 rank climb",
-      "app_id": "1589874371",
-      "country": "au",
-      "score": 92
-    },
-    {
-      "name": "HealthEquity Mobile",
-      "label": "US / Finance (free)",
-      "rank": 53,
-      "prev_rank": 68,
-      "delta": 15,
-      "signal": "+15 rank climb",
-      "app_id": "642959434",
-      "country": "us",
-      "score": 92
-    },
-    {
-      "name": "Nothing Bundt Cakes",
-      "label": "US / Food & Drink (free)",
-      "rank": 41,
-      "prev_rank": 52,
+      "name": "ManyPets",
+      "label": "GB / Finance (free)",
+      "rank": 19,
+      "prev_rank": 30,
       "delta": 11,
       "signal": "+11 rank climb",
-      "app_id": "6473964435",
-      "country": "us",
-      "score": 92
-    },
-    {
-      "name": "Blue Light Card",
-      "label": "AU / Shopping (free)",
-      "rank": 27,
-      "prev_rank": 33,
-      "delta": 6,
-      "signal": "+6 rank climb",
-      "app_id": "1637398997",
-      "country": "au",
-      "score": 91
-    },
-    {
-      "name": "Cleo AI: Manage Your Money",
-      "label": "GB / Finance (free)",
-      "rank": 36,
-      "prev_rank": 45,
-      "delta": 9,
-      "signal": "+9 rank climb",
-      "app_id": "1447274646",
+      "app_id": "6800750966",
       "country": "gb",
-      "score": 91
-    },
-    {
-      "name": "MoneyGram\u00ae: Money Transfer",
-      "label": "AU / Finance (free)",
-      "rank": 46,
-      "prev_rank": 58,
-      "delta": 12,
-      "signal": "+12 rank climb",
-      "app_id": "1085720801",
-      "country": "au",
-      "score": 90
-    },
-    {
-      "name": "DealSeek: Coupons & Discounts",
-      "label": "AU / Shopping (free)",
-      "rank": 48,
-      "prev_rank": 60,
-      "delta": 12,
-      "signal": "+12 rank climb",
-      "app_id": "6745274862",
-      "country": "au",
-      "score": 88
-    },
-    {
-      "name": "MoneySavingExpert",
-      "label": "GB / Finance (free)",
-      "rank": 33,
-      "prev_rank": 40,
-      "delta": 7,
-      "signal": "+7 rank climb",
-      "app_id": "1590502794",
-      "country": "gb",
-      "score": 88
-    },
-    {
-      "name": "Taptap Send: Money Transfer",
-      "label": "AU / Finance (free)",
-      "rank": 34,
-      "prev_rank": 41,
-      "delta": 7,
-      "signal": "+7 rank climb",
-      "app_id": "1413346006",
-      "country": "au",
-      "score": 87
-    },
-    {
-      "name": "Smart Salary Packaging",
-      "label": "AU / Finance (free)",
-      "rank": 35,
-      "prev_rank": 42,
-      "delta": 7,
-      "signal": "+7 rank climb",
-      "app_id": "6751791423",
-      "country": "au",
-      "score": 86
-    },
-    {
-      "name": "Crumbl",
-      "label": "US / Food & Drink (free)",
-      "rank": 32,
-      "prev_rank": 38,
-      "delta": 6,
-      "signal": "+6 rank climb",
-      "app_id": "1438166219",
-      "country": "us",
-      "score": 86
+      "score": 114
     },
     {
       "name": "V12 Retail Finance",
       "label": "GB / Finance (free)",
-      "rank": 45,
+      "rank": 38,
       "prev_rank": 55,
-      "delta": 10,
-      "signal": "+10 rank climb",
+      "delta": 17,
+      "signal": "+17 rank climb",
       "app_id": "1644278201",
       "country": "gb",
-      "score": 85
+      "score": 113
+    },
+    {
+      "name": "DealSeek: Coupons & Discounts",
+      "label": "US / Shopping (free)",
+      "rank": 7,
+      "prev_rank": 12,
+      "delta": 5,
+      "signal": "+5 rank climb",
+      "app_id": "6745274862",
+      "country": "us",
+      "score": 108
+    },
+    {
+      "name": "Whatnot: Shop, Sell, Connect",
+      "label": "AU / Shopping (free)",
+      "rank": 8,
+      "prev_rank": 13,
+      "delta": 5,
+      "signal": "+5 rank climb",
+      "app_id": "1488269261",
+      "country": "au",
+      "score": 107
+    },
+    {
+      "name": "Westfield ANZ",
+      "label": "AU / Shopping (free)",
+      "rank": 13,
+      "prev_rank": 19,
+      "delta": 6,
+      "signal": "+6 rank climb",
+      "app_id": "1456060976",
+      "country": "au",
+      "score": 105
+    },
+    {
+      "name": "BIG W",
+      "label": "AU / Shopping (free)",
+      "rank": 26,
+      "prev_rank": 36,
+      "delta": 10,
+      "signal": "+10 rank climb",
+      "app_id": "1589874371",
+      "country": "au",
+      "score": 104
+    },
+    {
+      "name": "Too Good To Go: End Food Waste",
+      "label": "US / Food & Drink (free)",
+      "rank": 13,
+      "prev_rank": 18,
+      "delta": 5,
+      "signal": "+5 rank climb",
+      "app_id": "1060683933",
+      "country": "us",
+      "score": 102
+    },
+    {
+      "name": "Quince: Luxury Essentials",
+      "label": "US / Shopping (free)",
+      "rank": 18,
+      "prev_rank": 23,
+      "delta": 5,
+      "signal": "+5 rank climb",
+      "app_id": "6670251421",
+      "country": "us",
+      "score": 97
+    },
+    {
+      "name": "Plum: Smart Saving & Investing",
+      "label": "GB / Finance (free)",
+      "rank": 55,
+      "prev_rank": 72,
+      "delta": 17,
+      "signal": "+17 rank climb",
+      "app_id": "1456139507",
+      "country": "gb",
+      "score": 96
+    },
+    {
+      "name": "myBOQ",
+      "label": "AU / Finance (free)",
+      "rank": 64,
+      "prev_rank": 83,
+      "delta": 19,
+      "signal": "+19 rank climb",
+      "app_id": "1577281043",
+      "country": "au",
+      "score": 93
     }
   ],
   "trends": [],
@@ -284,110 +284,47 @@
     {
       "name": "EL4CTEO/fast-anything",
       "topic": "developer-tools",
-      "stars": 7641,
+      "stars": 7671,
       "desc": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and pr",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "signal": "7641\u2605 in <30d",
-      "score": 7641
-    },
-    {
-      "name": "walidboulanouar/freefall",
-      "topic": "ai-agent",
-      "stars": 7537,
-      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "signal": "7537\u2605 in <30d",
-      "score": 7537
-    },
-    {
-      "name": "INK-Q/agy-fast",
-      "topic": "ai-agent",
-      "stars": 5755,
-      "desc": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%),",
-      "url": "https://github.com/INK-Q/agy-fast",
-      "signal": "5755\u2605 in <30d",
-      "score": 5755
+      "signal": "7671\u2605 in <30d",
+      "score": 7671
     },
     {
       "name": "INK-Q/agy-fast",
       "topic": "developer-tools",
-      "stars": 5755,
+      "stars": 5800,
       "desc": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%),",
       "url": "https://github.com/INK-Q/agy-fast",
-      "signal": "5755\u2605 in <30d",
-      "score": 5755
+      "signal": "5800\u2605 in <30d",
+      "score": 5800
     },
     {
       "name": "RMvdesi/obsidian-prism",
       "topic": "developer-tools",
-      "stars": 5716,
+      "stars": 5765,
       "desc": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity",
       "url": "https://github.com/RMvdesi/obsidian-prism",
-      "signal": "5716\u2605 in <30d",
-      "score": 5716
-    },
-    {
-      "name": "Misakago/langcore-live2d-studio",
-      "topic": "ai-agent",
-      "stars": 3447,
-      "desc": "LangCore Live2D Studio \u00b7 \u8bed\u6838\u9171\u516c\u76ca\u7ad9 \u00b7 \u5f00\u6e90 WebGL2 \u52a8\u753b\u4e0e\u672c\u5730\u9762\u6355\u5de5\u4f5c\u53f0",
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "signal": "3447\u2605 in <30d",
-      "score": 3447
+      "signal": "5765\u2605 in <30d",
+      "score": 5765
     },
     {
       "name": "warpdotdev/open-factory-spec",
       "topic": "developer-tools",
-      "stars": 1411,
+      "stars": 1450,
       "desc": "Open Factory Spec is an open, declarative specification for building software factories.",
       "url": "https://github.com/warpdotdev/open-factory-spec",
-      "signal": "1411\u2605 in <30d",
-      "score": 1411
-    },
-    {
-      "name": "sarvarbekabdupattoyev/dictator-win",
-      "topic": "ai-agent",
-      "stars": 1297,
-      "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Tele",
-      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-      "signal": "1297\u2605 in <30d",
-      "score": 1297
+      "signal": "1450\u2605 in <30d",
+      "score": 1450
     },
     {
       "name": "sherwinvishesh/clara",
       "topic": "developer-tools",
-      "stars": 1047,
+      "stars": 1051,
       "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI",
       "url": "https://github.com/sherwinvishesh/clara",
-      "signal": "1047\u2605 in <30d",
-      "score": 1047
-    },
-    {
-      "name": "w01fb0ss/PiBot",
-      "topic": "ai-agent",
-      "stars": 988,
-      "desc": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before an",
-      "url": "https://github.com/w01fb0ss/PiBot",
-      "signal": "988\u2605 in <30d",
-      "score": 988
-    },
-    {
-      "name": "Meh4058/crypto-analytics-platform",
-      "topic": "fintech",
-      "stars": 111,
-      "desc": "Crypto Analytics Platform lets you place simulated trades and track wallet values.",
-      "url": "https://github.com/Meh4058/crypto-analytics-platform",
-      "signal": "111\u2605 in <30d",
-      "score": 111
-    },
-    {
-      "name": "backfill-io/backfill",
-      "topic": "fintech",
-      "stars": 109,
-      "desc": "Accounting software that's actually fast and beautiful. Open-source, self-hosted bookkeeping built with Elixir, Phoenix ",
-      "url": "https://github.com/backfill-io/backfill",
-      "signal": "109\u2605 in <30d",
-      "score": 109
+      "signal": "1051\u2605 in <30d",
+      "score": 1051
     }
   ],
   "notes": []
