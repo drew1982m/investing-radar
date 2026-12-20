@@ -1,281 +1,281 @@
 {
-  "generated_utc": "2026-12-19T12:00:16.034477+00:00",
-  "date": "2026-12-19",
+  "generated_utc": "2026-12-20T12:10:28.891378+00:00",
+  "date": "2026-12-20",
   "appstore": [
     {
-      "name": "Blaire: Budget & Savings Goals",
-      "label": "US / Finance (free)",
-      "rank": 15,
-      "prev_rank": 53,
-      "delta": 38,
-      "signal": "+38 rank climb",
-      "app_id": "6812949147",
-      "country": "us",
-      "score": 199
-    },
-    {
-      "name": "Raiz | Earn, Save & Invest",
-      "label": "AU / Finance (free)",
-      "rank": 19,
-      "prev_rank": 55,
-      "delta": 36,
-      "signal": "+36 rank climb",
-      "app_id": "1065771295",
-      "country": "au",
-      "score": 189
-    },
-    {
-      "name": "Flex - Split Your Rent & Bills",
-      "label": "US / Finance (free)",
-      "rank": 56,
-      "prev_rank": 88,
-      "delta": 32,
-      "signal": "+32 rank climb",
-      "app_id": "1458274896",
-      "country": "us",
-      "score": 140
-    },
-    {
-      "name": "IMO Car Wash",
+      "name": "Petbarn: Pet Store & Advice",
       "label": "AU / Shopping (free)",
-      "rank": 36,
-      "prev_rank": 61,
-      "delta": 25,
-      "signal": "+25 rank climb",
-      "app_id": "6797975926",
-      "country": "au",
-      "score": 139
-    },
-    {
-      "name": "MoneySuperMarket",
-      "label": "GB / Finance (free)",
-      "rank": 32,
-      "prev_rank": 55,
+      "rank": 5,
+      "prev_rank": 28,
       "delta": 23,
       "signal": "+23 rank climb",
-      "app_id": "935274056",
-      "country": "gb",
-      "score": 137
-    },
-    {
-      "name": "Sprive - Mortgage Free, Faster",
-      "label": "GB / Finance (free)",
-      "rank": 9,
-      "prev_rank": 19,
-      "delta": 10,
-      "signal": "+10 rank climb",
-      "app_id": "1504836142",
-      "country": "gb",
-      "score": 121
-    },
-    {
-      "name": "HESTA",
-      "label": "AU / Finance (free)",
-      "rank": 2,
-      "prev_rank": 8,
-      "delta": 6,
-      "signal": "+6 rank climb",
-      "app_id": "1663706652",
+      "app_id": "6511222021",
       "country": "au",
-      "score": 116
-    },
-    {
-      "name": "Welcome Suica Mobile",
-      "label": "AU / Finance (free)",
-      "rank": 37,
-      "prev_rank": 54,
-      "delta": 17,
-      "signal": "+17 rank climb",
-      "app_id": "6738336566",
-      "country": "au",
-      "score": 114
-    },
-    {
-      "name": "PetSmart",
-      "label": "US / Shopping (free)",
-      "rank": 58,
-      "prev_rank": 82,
-      "delta": 24,
-      "signal": "+24 rank climb",
-      "app_id": "1175467091",
-      "country": "us",
-      "score": 114
-    },
-    {
-      "name": "Instant Cash Advance: Meridian",
-      "label": "US / Finance (free)",
-      "rank": 41,
-      "prev_rank": 58,
-      "delta": 17,
-      "signal": "+17 rank climb",
-      "app_id": "6833089609",
-      "country": "us",
-      "score": 110
-    },
-    {
-      "name": "MyPayNow.",
-      "label": "AU / Finance (free)",
-      "rank": 22,
-      "prev_rank": 31,
-      "delta": 9,
-      "signal": "+9 rank climb",
-      "app_id": "6767104934",
-      "country": "au",
-      "score": 105
-    },
-    {
-      "name": "Taptap Send: Money Transfer",
-      "label": "US / Finance (free)",
-      "rank": 23,
-      "prev_rank": 32,
-      "delta": 9,
-      "signal": "+9 rank climb",
-      "app_id": "1413346006",
-      "country": "us",
-      "score": 104
-    },
-    {
-      "name": "Frasers Plus",
-      "label": "GB / Finance (free)",
-      "rank": 12,
-      "prev_rank": 17,
-      "delta": 5,
-      "signal": "+5 rank climb",
-      "app_id": "1612215379",
-      "country": "gb",
-      "score": 103
-    },
-    {
-      "name": "Whipp: Meal Planner & Recipes",
-      "label": "US / Food & Drink (free)",
-      "rank": 27,
-      "prev_rank": 37,
-      "delta": 10,
-      "signal": "+10 rank climb",
-      "app_id": "6778126199",
-      "country": "us",
-      "score": 103
-    },
-    {
-      "name": "Spriggy",
-      "label": "AU / Finance (free)",
-      "rank": 32,
-      "prev_rank": 43,
-      "delta": 11,
-      "signal": "+11 rank climb",
-      "app_id": "1080870587",
-      "country": "au",
-      "score": 101
-    },
-    {
-      "name": "Taptap Send: Money Transfer",
-      "label": "AU / Finance (free)",
-      "rank": 35,
-      "prev_rank": 47,
-      "delta": 12,
-      "signal": "+12 rank climb",
-      "app_id": "1413346006",
-      "country": "au",
-      "score": 101
-    },
-    {
-      "name": "Google Finance",
-      "label": "GB / Finance (free)",
-      "rank": 56,
-      "prev_rank": 75,
-      "delta": 19,
-      "signal": "+19 rank climb",
-      "app_id": "6829861794",
-      "country": "gb",
-      "score": 101
-    },
-    {
-      "name": "Latitude App",
-      "label": "AU / Finance (free)",
-      "rank": 33,
-      "prev_rank": 44,
-      "delta": 11,
-      "signal": "+11 rank climb",
-      "app_id": "1373059866",
-      "country": "au",
-      "score": 100
-    },
-    {
-      "name": "Google Finance",
-      "label": "AU / Finance (free)",
-      "rank": 54,
-      "prev_rank": 72,
-      "delta": 18,
-      "signal": "+18 rank climb",
-      "app_id": "6829861794",
-      "country": "au",
-      "score": 100
-    },
-    {
-      "name": "Paytm: Secure UPI Payments",
-      "label": "AU / Finance (free)",
-      "rank": 34,
-      "prev_rank": 45,
-      "delta": 11,
-      "signal": "+11 rank climb",
-      "app_id": "473941634",
-      "country": "au",
-      "score": 99
-    },
-    {
-      "name": "Academy Sports + Outdoors",
-      "label": "US / Shopping (free)",
-      "rank": 71,
-      "prev_rank": 94,
-      "delta": 23,
-      "signal": "+23 rank climb",
-      "app_id": "1572699554",
-      "country": "us",
-      "score": 98
-    },
-    {
-      "name": "Shawbrook \u2013 Mobile Banking",
-      "label": "GB / Finance (free)",
-      "rank": 39,
-      "prev_rank": 51,
-      "delta": 12,
-      "signal": "+12 rank climb",
-      "app_id": "6759158925",
-      "country": "gb",
-      "score": 97
-    },
-    {
-      "name": "Beforepay: Borrow up to 5000",
-      "label": "AU / Finance (free)",
-      "rank": 40,
-      "prev_rank": 52,
-      "delta": 12,
-      "signal": "+12 rank climb",
-      "app_id": "1478582360",
-      "country": "au",
-      "score": 96
-    },
-    {
-      "name": "LemFi \u2014 Send. Save. Grow.",
-      "label": "AU / Finance (free)",
-      "rank": 70,
-      "prev_rank": 92,
-      "delta": 22,
-      "signal": "+22 rank climb",
-      "app_id": "1533066809",
-      "country": "au",
-      "score": 96
+      "score": 164
     },
     {
       "name": "Suica",
       "label": "AU / Finance (free)",
-      "rank": 23,
-      "prev_rank": 29,
-      "delta": 6,
-      "signal": "+6 rank climb",
+      "rank": 9,
+      "prev_rank": 23,
+      "delta": 14,
+      "signal": "+14 rank climb",
       "app_id": "1156875272",
       "country": "au",
-      "score": 95
+      "score": 133
+    },
+    {
+      "name": "NeatEat Recipes & Meal Planner",
+      "label": "US / Food & Drink (free)",
+      "rank": 45,
+      "prev_rank": 71,
+      "delta": 26,
+      "signal": "+26 rank climb",
+      "app_id": "6783742855",
+      "country": "us",
+      "score": 133
+    },
+    {
+      "name": "Welcome Suica Mobile",
+      "label": "AU / Finance (free)",
+      "rank": 26,
+      "prev_rank": 37,
+      "delta": 11,
+      "signal": "+11 rank climb",
+      "app_id": "6738336566",
+      "country": "au",
+      "score": 107
+    },
+    {
+      "name": "YouTrip",
+      "label": "AU / Finance (free)",
+      "rank": 42,
+      "prev_rank": 57,
+      "delta": 15,
+      "signal": "+15 rank climb",
+      "app_id": "1228562274",
+      "country": "au",
+      "score": 103
+    },
+    {
+      "name": "ATM Cash Advance\u30fbInstant Money",
+      "label": "US / Finance (free)",
+      "rank": 60,
+      "prev_rank": 81,
+      "delta": 21,
+      "signal": "+21 rank climb",
+      "app_id": "1507829573",
+      "country": "us",
+      "score": 103
+    },
+    {
+      "name": "Klarna | Smarter payments",
+      "label": "AU / Finance (free)",
+      "rank": 15,
+      "prev_rank": 20,
+      "delta": 5,
+      "signal": "+5 rank climb",
+      "app_id": "1115120118",
+      "country": "au",
+      "score": 100
+    },
+    {
+      "name": "Toss - Make finance easier",
+      "label": "AU / Finance (free)",
+      "rank": 57,
+      "prev_rank": 76,
+      "delta": 19,
+      "signal": "+19 rank climb",
+      "app_id": "839333328",
+      "country": "au",
+      "score": 100
+    },
+    {
+      "name": "moomoo - Trading & Investing",
+      "label": "AU / Finance (free)",
+      "rank": 37,
+      "prev_rank": 49,
+      "delta": 12,
+      "signal": "+12 rank climb",
+      "app_id": "6752379941",
+      "country": "au",
+      "score": 99
+    },
+    {
+      "name": "tricount: Split & Settle Bills",
+      "label": "AU / Finance (free)",
+      "rank": 64,
+      "prev_rank": 85,
+      "delta": 21,
+      "signal": "+21 rank climb",
+      "app_id": "349866256",
+      "country": "au",
+      "score": 99
+    },
+    {
+      "name": "Brigit: Cash Advance & Credit",
+      "label": "US / Finance (free)",
+      "rank": 21,
+      "prev_rank": 26,
+      "delta": 5,
+      "signal": "+5 rank climb",
+      "app_id": "1341884073",
+      "country": "us",
+      "score": 94
+    },
+    {
+      "name": "Splitwise",
+      "label": "AU / Finance (free)",
+      "rank": 22,
+      "prev_rank": 27,
+      "delta": 5,
+      "signal": "+5 rank climb",
+      "app_id": "458023433",
+      "country": "au",
+      "score": 93
+    },
+    {
+      "name": "Grant Cash Advance",
+      "label": "US / Finance (free)",
+      "rank": 22,
+      "prev_rank": 27,
+      "delta": 5,
+      "signal": "+5 rank climb",
+      "app_id": "6472350114",
+      "country": "us",
+      "score": 93
+    },
+    {
+      "name": "Whipp: Meal Planner & Recipes",
+      "label": "US / Food & Drink (free)",
+      "rank": 22,
+      "prev_rank": 27,
+      "delta": 5,
+      "signal": "+5 rank climb",
+      "app_id": "6778126199",
+      "country": "us",
+      "score": 93
+    },
+    {
+      "name": "Wagepay: Access up to 3,000",
+      "label": "AU / Finance (free)",
+      "rank": 38,
+      "prev_rank": 48,
+      "delta": 10,
+      "signal": "+10 rank climb",
+      "app_id": "1575314832",
+      "country": "au",
+      "score": 92
+    },
+    {
+      "name": "ReciMe: Recipes & Meal Planner",
+      "label": "US / Food & Drink (free)",
+      "rank": 29,
+      "prev_rank": 36,
+      "delta": 7,
+      "signal": "+7 rank climb",
+      "app_id": "1593779280",
+      "country": "us",
+      "score": 92
+    },
+    {
+      "name": "Cuvva",
+      "label": "GB / Finance (free)",
+      "rank": 27,
+      "prev_rank": 33,
+      "delta": 6,
+      "signal": "+6 rank climb",
+      "app_id": "979980804",
+      "country": "gb",
+      "score": 91
+    },
+    {
+      "name": "Remitly: Send money & transfer",
+      "label": "US / Finance (free)",
+      "rank": 26,
+      "prev_rank": 31,
+      "delta": 5,
+      "signal": "+5 rank climb",
+      "app_id": "674258465",
+      "country": "us",
+      "score": 89
+    },
+    {
+      "name": "Revolut: send, spend, and save",
+      "label": "US / Finance (free)",
+      "rank": 53,
+      "prev_rank": 67,
+      "delta": 14,
+      "signal": "+14 rank climb",
+      "app_id": "932493382",
+      "country": "us",
+      "score": 89
+    },
+    {
+      "name": "Lowe's Home Improvement",
+      "label": "US / Shopping (free)",
+      "rank": 29,
+      "prev_rank": 35,
+      "delta": 6,
+      "signal": "+6 rank climb",
+      "app_id": "457954781",
+      "country": "us",
+      "score": 89
+    },
+    {
+      "name": "Kohl's - Shopping & Discounts",
+      "label": "US / Shopping (free)",
+      "rank": 35,
+      "prev_rank": 41,
+      "delta": 6,
+      "signal": "+6 rank climb",
+      "app_id": "472014516",
+      "country": "us",
+      "score": 83
+    },
+    {
+      "name": "Veygo by Admiral Insurance",
+      "label": "GB / Finance (free)",
+      "rank": 39,
+      "prev_rank": 46,
+      "delta": 7,
+      "signal": "+7 rank climb",
+      "app_id": "1552373275",
+      "country": "gb",
+      "score": 82
+    },
+    {
+      "name": "THE ICONIC \u2013 Fashion Shopping",
+      "label": "AU / Shopping (free)",
+      "rank": 34,
+      "prev_rank": 39,
+      "delta": 5,
+      "signal": "+5 rank climb",
+      "app_id": "686483021",
+      "country": "au",
+      "score": 81
+    },
+    {
+      "name": "OnePass: Get more value",
+      "label": "AU / Shopping (free)",
+      "rank": 35,
+      "prev_rank": 40,
+      "delta": 5,
+      "signal": "+5 rank climb",
+      "app_id": "1633002640",
+      "country": "au",
+      "score": 80
+    },
+    {
+      "name": "Western Union Australia",
+      "label": "AU / Finance (free)",
+      "rank": 39,
+      "prev_rank": 45,
+      "delta": 6,
+      "signal": "+6 rank climb",
+      "app_id": "1122288720",
+      "country": "au",
+      "score": 79
     }
   ],
   "trends": [],
@@ -284,47 +284,47 @@
     {
       "name": "walidboulanouar/freefall",
       "topic": "ai-agent",
-      "stars": 32237,
+      "stars": 35045,
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
       "url": "https://github.com/walidboulanouar/freefall",
-      "signal": "32237\u2605 in <30d",
-      "score": 32237
+      "signal": "35045\u2605 in <30d",
+      "score": 35045
     },
     {
       "name": "EL4CTEO/fast-anything",
       "topic": "developer-tools",
-      "stars": 7923,
+      "stars": 8000,
       "desc": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP ser",
       "url": "https://github.com/EL4CTEO/fast-anything",
-      "signal": "7923\u2605 in <30d",
-      "score": 7923
+      "signal": "8000\u2605 in <30d",
+      "score": 8000
     },
     {
       "name": "saadkamal/opensky",
       "topic": "ai-agent",
-      "stars": 5953,
+      "stars": 6392,
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
       "url": "https://github.com/saadkamal/opensky",
-      "signal": "5953\u2605 in <30d",
-      "score": 5953
+      "signal": "6392\u2605 in <30d",
+      "score": 6392
     },
     {
       "name": "Misakago/langcore-live2d-studio",
       "topic": "ai-agent",
-      "stars": 3689,
+      "stars": 3746,
       "desc": "LangCore Live2D Studio \u00b7 \u8bed\u6838\u9171\u516c\u76ca\u7ad9 \u00b7 \u5f00\u6e90 WebGL2 \u52a8\u753b\u4e0e\u672c\u5730\u9762\u6355\u5de5\u4f5c\u53f0",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "signal": "3689\u2605 in <30d",
-      "score": 3689
+      "signal": "3746\u2605 in <30d",
+      "score": 3746
     },
     {
       "name": "warpdotdev/open-factory-spec",
       "topic": "developer-tools",
-      "stars": 1681,
+      "stars": 1711,
       "desc": "Open Factory Spec is an open, declarative specification for building software factories.",
       "url": "https://github.com/warpdotdev/open-factory-spec",
-      "signal": "1681\u2605 in <30d",
-      "score": 1681
+      "signal": "1711\u2605 in <30d",
+      "score": 1711
     },
     {
       "name": "sarvarbekabdupattoyev/dictator-win",
@@ -336,6 +336,24 @@
       "score": 1296
     },
     {
+      "name": "web-casa/divemakeup",
+      "topic": "ai-agent",
+      "stars": 1127,
+      "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through scre",
+      "url": "https://github.com/web-casa/divemakeup",
+      "signal": "1127\u2605 in <30d",
+      "score": 1127
+    },
+    {
+      "name": "sherwinvishesh/Intelligent-Model-Router",
+      "topic": "developer-tools",
+      "stars": 1104,
+      "desc": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends ",
+      "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
+      "signal": "1104\u2605 in <30d",
+      "score": 1104
+    },
+    {
       "name": "sherwinvishesh/clara",
       "topic": "developer-tools",
       "stars": 1067,
@@ -345,49 +363,31 @@
       "score": 1067
     },
     {
-      "name": "pibotspace/PiBot",
-      "topic": "ai-agent",
-      "stars": 1023,
-      "desc": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before an",
-      "url": "https://github.com/pibotspace/PiBot",
-      "signal": "1023\u2605 in <30d",
-      "score": 1023
-    },
-    {
-      "name": "sherwinvishesh/Intelligent-Model-Router",
-      "topic": "developer-tools",
-      "stars": 991,
-      "desc": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends ",
-      "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
-      "signal": "991\u2605 in <30d",
-      "score": 991
-    },
-    {
       "name": "JJordan0C/owlr-ai",
       "topic": "developer-tools",
-      "stars": 935,
+      "stars": 1036,
       "desc": "Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.",
       "url": "https://github.com/JJordan0C/owlr-ai",
-      "signal": "935\u2605 in <30d",
-      "score": 935
+      "signal": "1036\u2605 in <30d",
+      "score": 1036
     },
     {
       "name": "binkljinokef/robo-advisor",
       "topic": "fintech",
-      "stars": 117,
+      "stars": 217,
       "desc": "Robo advisor \u2014 open-source allocation & rebalancing CLI: risk survey to ETF allocation to exact rebalance orders. No API",
       "url": "https://github.com/binkljinokef/robo-advisor",
-      "signal": "117\u2605 in <30d",
-      "score": 117
+      "signal": "217\u2605 in <30d",
+      "score": 217
     },
     {
       "name": "backfill-io/backfill",
       "topic": "fintech",
-      "stars": 116,
+      "stars": 118,
       "desc": "Accounting software that's actually fast and beautiful. Open-source, self-hosted bookkeeping built with Elixir, Phoenix ",
       "url": "https://github.com/backfill-io/backfill",
-      "signal": "116\u2605 in <30d",
-      "score": 116
+      "signal": "118\u2605 in <30d",
+      "score": 118
     }
   ],
   "notes": []
