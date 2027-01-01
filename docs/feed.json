@@ -1,281 +1,281 @@
 {
-  "generated_utc": "2026-12-31T14:28:58.857046+00:00",
-  "date": "2026-12-31",
+  "generated_utc": "2027-01-01T14:55:37.911008+00:00",
+  "date": "2027-01-01",
   "appstore": [
     {
-      "name": "Candles - Trade Everything",
-      "label": "US / Finance (free)",
-      "rank": 33,
-      "prev_rank": 100,
-      "delta": 67,
-      "signal": "+67 rank climb",
-      "app_id": "6739891028",
-      "country": "us",
-      "score": 268
-    },
-    {
-      "name": "Windsor Store",
-      "label": "US / Shopping (free)",
-      "rank": 64,
-      "prev_rank": 99,
+      "name": "Waffle House Ordering",
+      "label": "US / Food & Drink (free)",
+      "rank": 37,
+      "prev_rank": 72,
       "delta": 35,
       "signal": "+35 rank climb",
-      "app_id": "6514323796",
+      "app_id": "1521577174",
       "country": "us",
+      "score": 168
+    },
+    {
+      "name": "Blaire: Budget & Savings Goals",
+      "label": "AU / Finance (free)",
+      "rank": 14,
+      "prev_rank": 39,
+      "delta": 25,
+      "signal": "+25 rank climb",
+      "app_id": "6812949147",
+      "country": "au",
+      "score": 161
+    },
+    {
+      "name": "Dunkin'",
+      "label": "US / Food & Drink (free)",
+      "rank": 8,
+      "prev_rank": 28,
+      "delta": 20,
+      "signal": "+20 rank climb",
+      "app_id": "1056813463",
+      "country": "us",
+      "score": 152
+    },
+    {
+      "name": "Budget Planner Tracker - Fleur",
+      "label": "AU / Finance (free)",
+      "rank": 63,
+      "prev_rank": 98,
+      "delta": 35,
+      "signal": "+35 rank climb",
+      "app_id": "1621020173",
+      "country": "au",
+      "score": 142
+    },
+    {
+      "name": "Buddy: Money & Budget Planner",
+      "label": "AU / Finance (free)",
+      "rank": 46,
+      "prev_rank": 75,
+      "delta": 29,
+      "signal": "+29 rank climb",
+      "app_id": "936422955",
+      "country": "au",
       "score": 141
     },
     {
-      "name": "Flex - Split Your Rent & Bills",
-      "label": "US / Finance (free)",
-      "rank": 16,
-      "prev_rank": 29,
+      "name": "SHEIN-Shopping Online",
+      "label": "AU / Shopping (free)",
+      "rank": 8,
+      "prev_rank": 20,
+      "delta": 12,
+      "signal": "+12 rank climb",
+      "app_id": "878577184",
+      "country": "au",
+      "score": 128
+    },
+    {
+      "name": "Welcome Suica Mobile",
+      "label": "AU / Finance (free)",
+      "rank": 19,
+      "prev_rank": 32,
       "delta": 13,
       "signal": "+13 rank climb",
-      "app_id": "1458274896",
-      "country": "us",
-      "score": 123
+      "app_id": "6738336566",
+      "country": "au",
+      "score": 120
     },
     {
-      "name": "Wendy\u2019s",
-      "label": "US / Food & Drink (free)",
-      "rank": 2,
-      "prev_rank": 8,
+      "name": "Suica",
+      "label": "AU / Finance (free)",
+      "rank": 7,
+      "prev_rank": 13,
       "delta": 6,
       "signal": "+6 rank climb",
-      "app_id": "540518599",
-      "country": "us",
-      "score": 116
-    },
-    {
-      "name": "WageGo: Earned Wage Access",
-      "label": "AU / Finance (free)",
-      "rank": 16,
-      "prev_rank": 25,
-      "delta": 9,
-      "signal": "+9 rank climb",
-      "app_id": "6780753708",
+      "app_id": "1156875272",
       "country": "au",
       "score": 111
     },
     {
-      "name": "People\u2019s Pension",
-      "label": "GB / Finance (free)",
-      "rank": 66,
-      "prev_rank": 91,
-      "delta": 25,
-      "signal": "+25 rank climb",
-      "app_id": "6474373367",
-      "country": "gb",
-      "score": 109
-    },
-    {
-      "name": "Cellarbrations",
-      "label": "AU / Shopping (free)",
-      "rank": 69,
-      "prev_rank": 93,
-      "delta": 24,
-      "signal": "+24 rank climb",
-      "app_id": "1640761158",
-      "country": "au",
-      "score": 103
-    },
-    {
-      "name": "Total Wine & More",
+      "name": "Wingstop",
       "label": "US / Food & Drink (free)",
-      "rank": 60,
-      "prev_rank": 80,
-      "delta": 20,
-      "signal": "+20 rank climb",
-      "app_id": "1277318070",
+      "rank": 9,
+      "prev_rank": 15,
+      "delta": 6,
+      "signal": "+6 rank climb",
+      "app_id": "454719277",
       "country": "us",
-      "score": 100
-    },
-    {
-      "name": "Blaire: Budget & Savings Goals",
-      "label": "GB / Finance (free)",
-      "rank": 46,
-      "prev_rank": 61,
-      "delta": 15,
-      "signal": "+15 rank climb",
-      "app_id": "6812949147",
-      "country": "gb",
-      "score": 99
-    },
-    {
-      "name": "Fundo: Fast & Easy Loans",
-      "label": "AU / Finance (free)",
-      "rank": 27,
-      "prev_rank": 35,
-      "delta": 8,
-      "signal": "+8 rank climb",
-      "app_id": "6746297021",
-      "country": "au",
-      "score": 97
-    },
-    {
-      "name": "Taptap Send: Money Transfer",
-      "label": "AU / Finance (free)",
-      "rank": 26,
-      "prev_rank": 33,
-      "delta": 7,
-      "signal": "+7 rank climb",
-      "app_id": "1413346006",
-      "country": "au",
-      "score": 95
-    },
-    {
-      "name": "Blaire: Budget & Savings Goals",
-      "label": "AU / Finance (free)",
-      "rank": 39,
-      "prev_rank": 50,
-      "delta": 11,
-      "signal": "+11 rank climb",
-      "app_id": "6812949147",
-      "country": "au",
-      "score": 94
-    },
-    {
-      "name": "Amex United Kingdom",
-      "label": "GB / Finance (free)",
-      "rank": 22,
-      "prev_rank": 27,
-      "delta": 5,
-      "signal": "+5 rank climb",
-      "app_id": "399021772",
-      "country": "gb",
-      "score": 93
-    },
-    {
-      "name": "MyPayNow.",
-      "label": "AU / Finance (free)",
-      "rank": 25,
-      "prev_rank": 30,
-      "delta": 5,
-      "signal": "+5 rank climb",
-      "app_id": "6767104934",
-      "country": "au",
-      "score": 90
-    },
-    {
-      "name": "Amex Australia",
-      "label": "AU / Finance (free)",
-      "rank": 31,
-      "prev_rank": 38,
-      "delta": 7,
-      "signal": "+7 rank climb",
-      "app_id": "418350340",
-      "country": "au",
-      "score": 90
-    },
-    {
-      "name": "Wagepay: Access up to 3,000",
-      "label": "AU / Finance (free)",
-      "rank": 50,
-      "prev_rank": 63,
-      "delta": 13,
-      "signal": "+13 rank climb",
-      "app_id": "1575314832",
-      "country": "au",
-      "score": 89
-    },
-    {
-      "name": "BogleFX",
-      "label": "AU / Finance (free)",
-      "rank": 53,
-      "prev_rank": null,
-      "delta": null,
-      "signal": "NEW to chart",
-      "app_id": "6801027881",
-      "country": "au",
-      "score": 87
-    },
-    {
-      "name": "ClearScore \u2013 Credit Score",
-      "label": "AU / Finance (free)",
-      "rank": 58,
-      "prev_rank": 73,
-      "delta": 15,
-      "signal": "+15 rank climb",
-      "app_id": "1056640628",
-      "country": "au",
-      "score": 87
-    },
-    {
-      "name": "Blaire: Budget & Savings Goals",
-      "label": "US / Finance (free)",
-      "rank": 30,
-      "prev_rank": 35,
-      "delta": 5,
-      "signal": "+5 rank climb",
-      "app_id": "6812949147",
-      "country": "us",
-      "score": 85
-    },
-    {
-      "name": "Santander Mobile Banking",
-      "label": "GB / Finance (free)",
-      "rank": 30,
-      "prev_rank": 35,
-      "delta": 5,
-      "signal": "+5 rank climb",
-      "app_id": "482973524",
-      "country": "gb",
-      "score": 85
+      "score": 109
     },
     {
       "name": "Papa Johns Pizza & Delivery",
       "label": "US / Food & Drink (free)",
-      "rank": 36,
-      "prev_rank": 43,
-      "delta": 7,
-      "signal": "+7 rank climb",
+      "rank": 25,
+      "prev_rank": 36,
+      "delta": 11,
+      "signal": "+11 rank climb",
       "app_id": "407517450",
       "country": "us",
-      "score": 85
+      "score": 108
     },
     {
-      "name": "Scottish Widows",
-      "label": "GB / Finance (free)",
-      "rank": 31,
-      "prev_rank": 36,
-      "delta": 5,
-      "signal": "+5 rank climb",
-      "app_id": "1502431233",
-      "country": "gb",
-      "score": 84
-    },
-    {
-      "name": "Blue Light Card",
-      "label": "AU / Shopping (free)",
-      "rank": 33,
-      "prev_rank": 38,
-      "delta": 5,
-      "signal": "+5 rank climb",
-      "app_id": "1637398997",
+      "name": "Raiz | Earn, Save & Invest",
+      "label": "AU / Finance (free)",
+      "rank": 20,
+      "prev_rank": 29,
+      "delta": 9,
+      "signal": "+9 rank climb",
+      "app_id": "1065771295",
       "country": "au",
-      "score": 82
+      "score": 107
     },
     {
-      "name": "The Cheesecake Factory",
-      "label": "US / Food & Drink (free)",
+      "name": "Spriggy",
+      "label": "AU / Finance (free)",
+      "rank": 26,
+      "prev_rank": 37,
+      "delta": 11,
+      "signal": "+11 rank climb",
+      "app_id": "1080870587",
+      "country": "au",
+      "score": 107
+    },
+    {
+      "name": "moomoo - Trading & Investing",
+      "label": "AU / Finance (free)",
+      "rank": 33,
+      "prev_rank": 46,
+      "delta": 13,
+      "signal": "+13 rank climb",
+      "app_id": "6752379941",
+      "country": "au",
+      "score": 106
+    },
+    {
+      "name": "Frollo - Feel good about money",
+      "label": "AU / Finance (free)",
+      "rank": 39,
+      "prev_rank": 54,
+      "delta": 15,
+      "signal": "+15 rank climb",
+      "app_id": "1179563005",
+      "country": "au",
+      "score": 106
+    },
+    {
+      "name": "Toss - Make finance easier",
+      "label": "AU / Finance (free)",
       "rank": 40,
-      "prev_rank": 47,
+      "prev_rank": 55,
+      "delta": 15,
+      "signal": "+15 rank climb",
+      "app_id": "839333328",
+      "country": "au",
+      "score": 105
+    },
+    {
+      "name": "Slice: Pizza, Tacos, & More",
+      "label": "US / Food & Drink (free)",
+      "rank": 46,
+      "prev_rank": 63,
+      "delta": 17,
+      "signal": "+17 rank climb",
+      "app_id": "699705083",
+      "country": "us",
+      "score": 105
+    },
+    {
+      "name": "Plum: Smart Saving & Investing",
+      "label": "GB / Finance (free)",
+      "rank": 19,
+      "prev_rank": 26,
       "delta": 7,
       "signal": "+7 rank climb",
-      "app_id": "6753362006",
-      "country": "us",
-      "score": 81
+      "app_id": "1456139507",
+      "country": "gb",
+      "score": 102
     },
     {
-      "name": "Split Pay: Split Bills in Two",
+      "name": "Whataburger",
+      "label": "US / Food & Drink (free)",
+      "rank": 35,
+      "prev_rank": 47,
+      "delta": 12,
+      "signal": "+12 rank climb",
+      "app_id": "1141643627",
+      "country": "us",
+      "score": 101
+    },
+    {
+      "name": "Texas Roadhouse Mobile",
+      "label": "US / Food & Drink (free)",
+      "rank": 33,
+      "prev_rank": 44,
+      "delta": 11,
+      "signal": "+11 rank climb",
+      "app_id": "1097534083",
+      "country": "us",
+      "score": 100
+    },
+    {
+      "name": "CIDER - Clothing & Fashion",
+      "label": "AU / Shopping (free)",
+      "rank": 45,
+      "prev_rank": 59,
+      "delta": 14,
+      "signal": "+14 rank climb",
+      "app_id": "1539133680",
+      "country": "au",
+      "score": 97
+    },
+    {
+      "name": "Alinea: Automated Investing",
       "label": "US / Finance (free)",
-      "rank": 44,
-      "prev_rank": 52,
+      "rank": 30,
+      "prev_rank": 38,
       "delta": 8,
       "signal": "+8 rank climb",
-      "app_id": "6448634850",
+      "app_id": "1554623825",
       "country": "us",
-      "score": 80
+      "score": 94
+    },
+    {
+      "name": "TradingView: Track All Markets",
+      "label": "AU / Finance (free)",
+      "rank": 49,
+      "prev_rank": 62,
+      "delta": 13,
+      "signal": "+13 rank climb",
+      "app_id": "1205990992",
+      "country": "au",
+      "score": 90
+    },
+    {
+      "name": "LEGO\u00ae Insiders: Shop & Rewards",
+      "label": "AU / Shopping (free)",
+      "rank": 37,
+      "prev_rank": 46,
+      "delta": 9,
+      "signal": "+9 rank climb",
+      "app_id": "6740403375",
+      "country": "au",
+      "score": 90
+    },
+    {
+      "name": "LEGO\u00ae Insiders: Shop & Rewards",
+      "label": "US / Shopping (free)",
+      "rank": 43,
+      "prev_rank": 54,
+      "delta": 11,
+      "signal": "+11 rank climb",
+      "app_id": "6740403375",
+      "country": "us",
+      "score": 90
+    },
+    {
+      "name": "Rest Super",
+      "label": "AU / Finance (free)",
+      "rank": 47,
+      "prev_rank": 59,
+      "delta": 12,
+      "signal": "+12 rank climb",
+      "app_id": "1159541365",
+      "country": "au",
+      "score": 89
     }
   ],
   "trends": [],
@@ -284,74 +284,74 @@
     {
       "name": "walidboulanouar/freefall",
       "topic": "ai-agent",
-      "stars": 48103,
+      "stars": 48604,
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo",
       "url": "https://github.com/walidboulanouar/freefall",
-      "signal": "48103\u2605 in <30d",
-      "score": 48103
+      "signal": "48604\u2605 in <30d",
+      "score": 48604
     },
     {
       "name": "saadkamal/opensky",
       "topic": "ai-agent",
-      "stars": 10087,
+      "stars": 10247,
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text w",
       "url": "https://github.com/saadkamal/opensky",
-      "signal": "10087\u2605 in <30d",
-      "score": 10087
+      "signal": "10247\u2605 in <30d",
+      "score": 10247
     },
     {
       "name": "Misakago/langcore-live2d-studio",
       "topic": "ai-agent",
-      "stars": 4306,
+      "stars": 4335,
       "desc": "LangCore Live2D Studio \u00b7 \u8bed\u6838\u9171\u516c\u76ca\u7ad9 \u00b7 \u5f00\u6e90 WebGL2 \u52a8\u753b\u4e0e\u672c\u5730\u9762\u6355\u5de5\u4f5c\u53f0",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "signal": "4306\u2605 in <30d",
-      "score": 4306
+      "signal": "4335\u2605 in <30d",
+      "score": 4335
     },
     {
       "name": "stencil-hq/tern",
       "topic": "developer-tools",
-      "stars": 3639,
+      "stars": 3679,
       "desc": "\u2325 Terminal with the workspace wired in. Built by Stencil Labs.",
       "url": "https://github.com/stencil-hq/tern",
-      "signal": "3639\u2605 in <30d",
-      "score": 3639
+      "signal": "3679\u2605 in <30d",
+      "score": 3679
     },
     {
       "name": "rustyardorg/rustyard",
       "topic": "developer-tools",
-      "stars": 2135,
+      "stars": 2216,
       "desc": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an o",
       "url": "https://github.com/rustyardorg/rustyard",
-      "signal": "2135\u2605 in <30d",
-      "score": 2135
+      "signal": "2216\u2605 in <30d",
+      "score": 2216
     },
     {
       "name": "warpdotdev/open-factory-spec",
       "topic": "developer-tools",
-      "stars": 1988,
+      "stars": 2106,
       "desc": "Open Factory Spec is an open, declarative specification for building software factories.",
       "url": "https://github.com/warpdotdev/open-factory-spec",
-      "signal": "1988\u2605 in <30d",
-      "score": 1988
+      "signal": "2106\u2605 in <30d",
+      "score": 2106
+    },
+    {
+      "name": "LocalMaxxer/LocalMaxxer",
+      "topic": "ai-agent",
+      "stars": 1636,
+      "desc": "Qwen 4 at 100 tok/s and DeepSeek V4.1 at 30 tok/s on an 8 GB GPU. Private, offline and free. Rust + Vulkan engine for Wi",
+      "url": "https://github.com/LocalMaxxer/LocalMaxxer",
+      "signal": "1636\u2605 in <30d",
+      "score": 1636
     },
     {
       "name": "web-casa/divemakeup",
       "topic": "ai-agent",
-      "stars": 1614,
+      "stars": 1621,
       "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through scre",
       "url": "https://github.com/web-casa/divemakeup",
-      "signal": "1614\u2605 in <30d",
-      "score": 1614
-    },
-    {
-      "name": "xuliang2024/lowb",
-      "topic": "ai-agent",
-      "stars": 1520,
-      "desc": "AI \u8ba2\u9605\u5361\u7f51\u6bd4\u4ef7\u3001\u81ea\u52a9\u5c0f\u5e97\u884c\u60c5\u4e0e API \u4e2d\u8f6c\u7ad9\u76d1\u63a7\u96f7\u8fbe\uff08lowb.cc\uff09\uff1a\u805a\u5408 1,400+ \u5361\u7f51/\u53d1\u5361\u7ad9 39,500+ \u5546\u54c1\u62a5\u4ef7\uff0c\u5bf9\u6bd4 ChatGPT Plus/Pro\u3001Claude\u3001Gemini\u3001Grok\u3001Cursor \u6709\u8d27\u6700\u4f4e\u4ef7",
-      "url": "https://github.com/xuliang2024/lowb",
-      "signal": "1520\u2605 in <30d",
-      "score": 1520
+      "signal": "1621\u2605 in <30d",
+      "score": 1621
     },
     {
       "name": "JJordan0C/owlr-ai",
@@ -363,31 +363,31 @@
       "score": 1239
     },
     {
-      "name": "clipy-recorder/claude-code-screen-recorder",
+      "name": "farrashaykar/not-just-x",
       "topic": "developer-tools",
       "stars": 1197,
-      "desc": "Screen recorder for Claude Code: record your screen, talk, and Claude reads what you said, clicked and showed. Record bu",
-      "url": "https://github.com/clipy-recorder/claude-code-screen-recorder",
+      "desc": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French.",
+      "url": "https://github.com/farrashaykar/not-just-x",
       "signal": "1197\u2605 in <30d",
       "score": 1197
     },
     {
       "name": "Forgta/guidance-ai",
       "topic": "fintech",
-      "stars": 576,
+      "stars": 645,
       "desc": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step gui",
       "url": "https://github.com/Forgta/guidance-ai",
-      "signal": "576\u2605 in <30d",
-      "score": 576
+      "signal": "645\u2605 in <30d",
+      "score": 645
     },
     {
       "name": "backfill-io/backfill",
       "topic": "fintech",
-      "stars": 133,
+      "stars": 134,
       "desc": "Accounting software that's actually fast and beautiful. Open-source, self-hosted bookkeeping built with Elixir, Phoenix,",
       "url": "https://github.com/backfill-io/backfill",
-      "signal": "133\u2605 in <30d",
-      "score": 133
+      "signal": "134\u2605 in <30d",
+      "score": 134
     }
   ],
   "notes": []
